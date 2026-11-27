@@ -28,7 +28,7 @@ resource "aws_lb_target_group" "frontend_tg" {
     path                = "/"
     protocol            = "HTTP"
     interval            = 30
-    timeout             = 5
+    timeout             = 8
     healthy_threshold   = 2
     unhealthy_threshold = 2
   }
